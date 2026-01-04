@@ -1,0 +1,29 @@
+{
+  "IRC 2021": [
+    {
+      "code": "R322.1",
+      "title": "Foundation Design and Construction",
+      "description": "Foundations shall be designed and constructed to accommodate all loads, including dead loads, live loads, and lateral loads as prescribed by this code."
+    },
+    {
+      "code": "R322.2",
+      "title": "Water-Resistant Barriers",
+      "description": "Basement walls below grade shall be of solid material or solid grouted cavity wall construction and shall have a dampproofing or waterproofing system applied to the exterior surface."
+    },
+    {
+      "code": "R322.3",
+      "title": "Moisture Management",
+      "description": "The interior surfaces of foundation walls and rim joists shall be covered with a class I vapor retarder or higher in accordance with Table R202.3a."
+    },
+    {
+      "code": "E3401",
+      "title": "General Electrical Requirements",
+      "description": "All electrical equipment shall be listed and labeled, and all electrical outlets and switches shall be grounded and protected with GFCI protection where required."
+    },
+    {
+      "code": "R505",
+      "title": "Connections and Fastening",
+      "description": "All connections shall be made with fasteners that are appropriate for the materials being connected and shall be spaced, installed and torqued per manufacturer specifications."
+    }
+  ]
+}

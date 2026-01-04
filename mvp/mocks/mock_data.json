@@ -1,0 +1,41 @@
+{
+  "contractor_profiles": [
+    {
+      "id": 1,
+      "name": "SafeWorks Contracting",
+      "rating": 4.8,
+      "reviews": 127,
+      "bid_range": [2100, 2800],
+      "response_time": "2 hours",
+      "specialty": "Structural repairs"
+    },
+    {
+      "id": 2,
+      "name": "ElectroFix Professionals",
+      "rating": 4.9,
+      "reviews": 89,
+      "bid_range": [1800, 2400],
+      "response_time": "4 hours",
+      "specialty": "Electrical systems"
+    },
+    {
+      "id": 3,
+      "name": "MoistureGuard Solutions",
+      "rating": 4.7,
+      "reviews": 156,
+      "bid_range": [1500, 2200],
+      "response_time": "1 hour",
+      "specialty": "Water damage remediation"
+    }
+  ],
+  "insurance_multipliers": {
+    "Structural": 0.15,
+    "Electrical": 0.25,
+    "Moisture": 0.12,
+    "Cosmetic": 0.02
+  },
+  "blockchain_certificate_template": {
+    "title": "Immutable Inspection Certificate",
+    "description": "This inspection has been permanently recorded on a distributed ledger and cannot be altered."
+  }
+}

@@ -1,0 +1,11 @@
+.streamlit/
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+.DS_Store
+venv/
+*.mp4
+*.mov
+/tmp/
+.pytest_cache/
